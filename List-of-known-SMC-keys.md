@@ -1,7 +1,7 @@
 For convenience, I moved this list over from https://app.assembla.com/spaces/fakesmc/wiki
 
-| KEY| 	TYPE 	| SIZE 	| ATTRIBUTES 	| DESCRIPTION |
----------------------------------------------------
+| KEY |	TYPE | SIZE | ATTRIBUTES | DESCRIPTION |
+|-----|------|------|------------|-------------|
 |#KEY | ui32 | 4 | K_CONST | Number of Keys|
 |+LKS | flag | 1 | K_FUNC_R| 	
 
